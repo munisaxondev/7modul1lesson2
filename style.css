@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Roboto Condensed;
+    min-height: 100vh;
+    background-color: rgb(193, 247, 193);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 48px 24px;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.saver {
+    height: 500px;
+    background-color: #70a767;
+    gap: 24px;
+    max-width: 400px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 12px;
+    padding-left: 6px;
+
+}
+.saver1{
+    display: flex;
+    gap: 20px;
+    width: 200px;
+    margin-top: 10px;
+}
+h1{
+    font-family: Roboto Condensed;
+    color: white;
+    font-weight: 900;
+    font-size: 28px;
+    text-align: center;
+}
+
+h2{
+    font-family: Roboto Condensed;
+    color: rgb(0, 0, 0);
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center; 
+    margin-top: 4px;
+}
+h3{
+    font-family: Roboto Condensed;
+    color: red;
+    font-weight: 600;
+    font-size: 22px;
+    text-decoration: line-through;
+}
+
+h4{
+    font-family: Roboto Condensed;
+    color: aliceblue;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: center; 
+}
+
+h6{
+    font-family: Roboto Condensed;
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    font-size: 22px;
+    text-align: center; 
+}
+
